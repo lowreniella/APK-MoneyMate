@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+build/
+dist/
+.gradio/
+users.csv
+moneymate_data.csv
